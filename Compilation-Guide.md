@@ -3,7 +3,7 @@ This guide is going to explain how to build the project.
 
 ## Requirements
 You are going to need some minimal dependencies in order to build the code base.
-* Compiler with support for *C++17*.
+* Compiler with support for *C++17*.  [Here](https://github.com/BiagioFesta/algorithms/wiki/Tested-Compilers) a list of tested compilers.
 * [Git](https://git-scm.com/).
 * [Conan](https://conan.io/).
 * [CMake](https://cmake.org/).
