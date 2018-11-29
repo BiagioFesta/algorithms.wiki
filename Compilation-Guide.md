@@ -26,14 +26,19 @@ conan remote add conan-mpusz https://api.bintray.com/conan/mpusz/conan-mpusz
 ~~~~
 cd algorithms
 ~~~~
+
   * Create a convenient build directory:
 ~~~~
 mkdir build && cd build
 ~~~~
-  * Install libraries dependencies (you can change the `build_type` to `Debug`):
+
+  * Install libraries dependencies (you can change the `build_type` to `Debug`). 
+
+Be careful, by default `Conan` is going to use `stdlibc++` (default C++ library on GNU compiler). The project does not support this old ABI interface. So you should add the directive `--settings compiler.libcxx=libstdc++11`.
 ~~~~
 conan install --settings build_type=Release --build=missing ..
 ~~~~
+
   * Generate build files with `CMake` with the following configuration definitions:
      *  `-DCMAKE_BUILD_TYPE`:
         * `Debug`.
