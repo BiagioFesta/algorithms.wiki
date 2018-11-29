@@ -33,7 +33,6 @@ mkdir build && cd build
 ~~~~
 
   * Install libraries dependencies (you can change the `build_type` to `Debug`). 
-
 Be careful, by default `Conan` is going to use `stdlibc++` (default C++ library on GNU compiler). The project does not support this old ABI interface. So you should add the directive `--settings compiler.libcxx=libstdc++11`.
 ~~~~
 conan install --settings build_type=Release --build=missing ..
