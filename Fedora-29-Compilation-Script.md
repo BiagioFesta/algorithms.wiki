@@ -8,7 +8,7 @@ export ALGORITHMS_INSTALL_PREFIX=${HOME} && \
  \
  \
  \
-${ALGORITHMS_PREFIX_SUDO} yum install -y gcc gcc-c++ make git cmake python python-pip && \
+${ALGORITHMS_PREFIX_SUDO} yum install -y gcc gcc-c++ make git cmake python3 python3-pip && \
 ${ALGORITHMS_PREFIX_SUDO} pip3 install conan && \
 (conan remote add conan-mpusz https://api.bintray.com/conan/mpusz/conan-mpusz || true) && \
 cd ${ALGORITHMS_INSTALL_PREFIX} && \
