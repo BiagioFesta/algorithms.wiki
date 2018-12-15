@@ -4,6 +4,6 @@
       - [ArchLinux](https://github.com/BiagioFesta/algorithms/wiki/ArchLinux-Compilation-Script)
       - [Fedora 29](https://github.com/BiagioFesta/algorithms/wiki/Fedora-29-Compilation-Script)
    - [Tested Compilers](https://github.com/BiagioFesta/algorithms/wiki/Tested-Compilers)
-
+- [Problems List](https://github.com/BiagioFesta/algorithms/wiki/Problems-List)
 - Algorithms
    - [Freedom-Trail](https://github.com/BiagioFesta/algorithms/wiki/Freedom-Trail)
