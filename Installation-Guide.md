@@ -1,7 +1,7 @@
 # Installation Guide
 
 In order to install the software, you have several choices:
- * Download and execute a **prebuilt** *Docker* image.
+ * Download and execute a **prebuilt** *[Docker](https://www.docker.com/)* image.
  * **Compile** the software from sources.
 
 ## Prebuilt Docker Image
