@@ -1,6 +1,7 @@
 - [Problems List](https://github.com/BiagioFesta/algorithms/wiki/Problems-List)
-- [Compilation Guide](https://github.com/BiagioFesta/algorithms/wiki/Compilation-Guide)
-   - Compilation Scripts:
+- [Installation Guide](https://github.com/BiagioFesta/algorithms/wiki/Installation-Guide)
+  - [Prebuilt Docker Image](https://github.com/BiagioFesta/algorithms/wiki/Prebuilt-Docker-Image)
+  - [Compilation Guide](https://github.com/BiagioFesta/algorithms/wiki/Compilation-Guide)
       - [Ubuntu 18.10](https://github.com/BiagioFesta/algorithms/wiki/Ubuntu-18.10-Compilation-Script)
       - [ArchLinux](https://github.com/BiagioFesta/algorithms/wiki/ArchLinux-Compilation-Script)
       - [Fedora 29](https://github.com/BiagioFesta/algorithms/wiki/Fedora-29-Compilation-Script)
