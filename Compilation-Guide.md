@@ -12,13 +12,13 @@ You are going to need some minimal dependencies in order to build the code base.
 #### Get the source code
 * Download the source code as repository via git:
 ~~~~
-git clone https://github.com/BiagioFesta/algorithms.git
+git clone https://github.com/BiagioFesta/aimaze.git
 ~~~~
 
 #### Add `Conan` Remote
  * Add external remote to `conan`:
 ~~~
-conan remote add conan-mpusz https://api.bintray.com/conan/mpusz/conan-mpusz
+conan remote add public-conan https://api.bintray.com/conan/bincrafters/public-conan
 ~~~
 
 ### Compilation with `CMake`
@@ -29,7 +29,10 @@ cd algorithms
 
   * Create a convenient build directory:
 ~~~~
-mkdir build && cd build
+mkdir build
+~~~~
+~~~~
+cd build
 ~~~~
 
   * Install libraries dependencies (you can change the `build_type` to `Debug`). 
@@ -42,11 +45,9 @@ conan install --settings build_type=Release --build=missing ..
      *  `-DCMAKE_BUILD_TYPE`:
         * `Debug`.
         * `Release`.
-     * `-DBUILD_BENCHMARK` (specify if you want to build benchmark executable as well):
-        * `NO` (Default).
-        * `YES`.
+
 ~~~
-cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_BENCHMARK=YES ..
+cmake -DCMAKE_BUILD_TYPE=Release ..
 ~~~
 
   * Build the source codes (if you build with `Visual Studio` you need to specify `--config` directive):
