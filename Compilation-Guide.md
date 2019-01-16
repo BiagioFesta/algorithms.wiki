@@ -45,7 +45,7 @@ conan install --settings build_type=Release --build=missing ..
      *  `-DCMAKE_BUILD_TYPE`:
         * `Debug`.
         * `Release`.
-     * `-DBUILD_BENCHMARK` (specify if you want to build benchmark executable as well):
+     * `-DBUILD_BENCHMARK` (specifies if you want to build benchmark executable as well):
         * `NO` (Default).
         * `YES`.
 
