@@ -12,13 +12,13 @@ You are going to need some minimal dependencies in order to build the code base.
 #### Get the source code
 * Download the source code as repository via git:
 ~~~~
-git clone https://github.com/BiagioFesta/aimaze.git
+git clone https://github.com/BiagioFesta/algorithms.git
 ~~~~
 
 #### Add `Conan` Remote
  * Add external remote to `conan`:
 ~~~
-conan remote add public-conan https://api.bintray.com/conan/bincrafters/public-conan
+conan remote add conan-mpusz https://api.bintray.com/conan/mpusz/conan-mpusz
 ~~~
 
 ### Compilation with `CMake`
